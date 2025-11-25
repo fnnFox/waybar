@@ -1,0 +1,36 @@
+* {
+	font-family: "MxPlus IBM VGA 8x16", monospace;
+	font-size: 16px;
+	color: #eceff4;
+	background: transparent;
+}
+
+window#waybar {
+	background-color: #2e3440;
+	border-bottom: 2px solid #4c566a;
+	padding: 4px 10px;
+}
+
+#workspaces button {
+	padding: 4px 8px;
+	margin: 2px;
+	border-radius: 6px;
+	background-color: #3b4252;
+}
+
+#workspaces button.active {
+	background-color: #81a1c1;
+}
+
+#clock, #audio, #tray, #custom-minimize {
+	margin: 0 8px;
+}
+
+#audio {
+	color: #a3be8c;
+}
+
+#custom-minimize {
+	color: #ffb86c;
+	font-size: 16px;
+}

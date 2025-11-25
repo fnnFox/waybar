@@ -1,0 +1,60 @@
+
+{
+	"layer": "top",
+	"position": "top",
+	"modules-left": ["hyprland/workspaces", "custom/minimize"],
+	"modules-center": ["clock"],
+	"modules-right": ["tray", "pulseaudio", "network", "hyprland/language"],
+
+	"custom/minimize": {
+		"format": "_",
+		"tooltip": "Свернуть все окна",
+		"on-click": "hyprctl dispatch togglespecialworkspace minimized",
+		"interval": 60
+	},
+
+	"clock": {
+		"format": "{:%H:%M %d.%m.%Y}",
+		"tooltip-format": "<tt><small>{calendar}</small></tt>",
+		"calendar": {
+			"mode": "year",
+			"mode-mon-col": 3,
+			"weeks-pos": "right",
+			"on-scroll": 1,
+			"format": {
+				"months": "<span color='#ffead3'><b>{}</b></span>",
+				"days": "<span color='#ecc6d9'><b>{}</b></span>",
+				"weeks": "<span color='#99ffdd'><b>W{}</b></span>",
+				"today": "<span color='#ff6699'><b><u>{}</u></b></span>"
+			}
+		}
+	},
+
+	"hyprland/language": {
+		"format": "{}",
+		"format-en": "EN",
+		"format-ru": "RU"
+	},
+ 
+	"pulseaudio": {
+		"format": "S {volume}%",
+		"format-muted": "M {volume}%",
+		"on-click": "wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle",
+		"on-click-right": "pavucontrol",
+		"scroll-step": 5,
+		"on-scroll-up": "wpctl set-volume @DEFAULT_AUDIO_SINK@ 5%+",
+		"on-scroll-down": "wpctl set-volume @DEFAULT_AUDIO_SINK@ 5%-",
+	},
+
+	"network": {
+		"format-ethernet": "ETH",
+		"format-disconnected": "OFF",
+		"tooltip-format": "{ifname}: {ipaddr}/{cidr}",
+		"on-click": "kitty nmtui"
+	},
+
+	"tray": {
+		"icon-size": 16,
+		"spacing": 10
+	}
+}
