@@ -1,14 +1,20 @@
-
 {
 	"layer": "top",
 	"position": "top",
+
+	"margin-top": 5,
+	"margin-left": 5,
+	"margin-right": 5,
+	"margin-bottom": 0,
+
+	"spacing": 15,
 	"modules-left": ["hyprland/workspaces", "custom/minimize"],
 	"modules-center": ["clock"],
 	"modules-right": ["tray", "pulseaudio", "network", "hyprland/language"],
 
 	"custom/minimize": {
 		"format": "_",
-		"tooltip": "Свернуть все окна",
+		"tooltip-format": "Свернуть все окна",
 		"on-click": "hyprctl dispatch togglespecialworkspace minimized",
 		"interval": 60
 	},
@@ -37,8 +43,8 @@
 	},
  
 	"pulseaudio": {
-		"format": "S {volume}%",
-		"format-muted": "M {volume}%",
+		"format": "S:{volume}%",
+		"format-muted": "M:{volume}%",
 		"on-click": "wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle",
 		"on-click-right": "pavucontrol",
 		"scroll-step": 5,
