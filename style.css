@@ -30,6 +30,7 @@ tooltip {
 	padding: 4px 8px;
 	margin: 4px;
 	border-radius: 15px;
+	border-width: 2px;
 	background-color: #3b4252;
 }
 
