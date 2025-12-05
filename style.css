@@ -5,30 +5,63 @@
 	background: transparent;
 }
 
-window#waybar {
-	background-color: rgba(30, 30, 46, 0.8);
-	border: 1px solid rgba(255, 255, 255, 0.2);
-	border-radius: 12px;
-	color: #cdd6f4;
-	transition-property: background-color;
-	transition-duration: 0.5s;
+#waybar {
+	background-color: rgba(30,30,46,0.5);
+	border-bottom: 2px solid rgba(255, 255, 255, 0.1);
+	border-radius: 15px;
 }
 
 tooltip {
-	background: rgba(30, 30, 46, 0.9);
-	border-radius: 10px;
-	border-width: 2px;
-	border-style: solid;
-	border-color: #666688;
+	background: rgba(30, 30, 46, 0.8);
+	border-radius: 18px;
+	border-top: 1px solid #666688;
+}
+
+menu {
+	background: rgba(20,20,40,0.5);
+	border: 1px solid rgba(255, 255, 255, 0.1);
+	border-top: 2px solid rgba(255, 255, 255, 0.3);
+	border-bottom: 2px solid rgba(255, 255, 255, 0.3);
+	border-radius: 10px 10px 10px 10px;
+}
+
+menu menuitem:hover {
+	background-color: rgba(50, 50, 60, 0.7);
+	border: 1px solid rgba(255, 255, 255, 0.05);
+	border-radius: 5px;
+}
+
+menu separator {
+	min-height: 1px;
+	background-color: rgba(255, 255, 255, 0.1);
+}
+
+.modules-left, .modules-center, .modules-right {
+	background-color: rgba(30, 30, 46, 0.7);
+	border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+	border-right: 1px solid rgba(255, 255, 255, 0.3);
+	border-radius: 19px;
+	margin: 3px 3px 3px 3px;
+}
+
+.modules-left {
+	padding-left: 0;
+	padding-right: 0;
+}
+
+.modules-center {
+	padding-left: 15px;
+	padding-right: 15px;
 }
 
 .modules-right {
-	padding-right: 14px;
+	padding-left: 15px;
+	padding-right: 15px;	
 }
 
 #workspaces button {
-	padding: 4px 8px;
-	margin: 4px;
+	padding: 1px 8px;
+	margin: 3px;
 	border-radius: 15px;
 	border-width: 2px;
 	background-color: #3b4252;
@@ -36,17 +69,4 @@ tooltip {
 
 #workspaces button.active {
 	background-color: #81a1c1;
-}
-
-#clock, #audio, #tray, #custom-minimize {
-	margin: 0 8px;
-}
-
-#audio {
-	color: #a3be8c;
-}
-
-#custom-minimize {
-	color: #ffb86c;
-	font-size: 16px;
 }
