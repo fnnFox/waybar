@@ -27,7 +27,7 @@ menu {
 
 menu menuitem:hover {
 	background-color: rgba(50, 50, 60, 0.7);
-	border: 1px solid rgba(255, 255, 255, 0.05);
+	border: 0px solid rgba(255, 255, 255, 0.05);
 	border-radius: 5px;
 }
 
@@ -60,7 +60,7 @@ menu separator {
 }
 
 #workspaces button {
-	padding: 1px 8px;
+	padding: 0px 4px;
 	margin: 3px;
 	border-radius: 15px;
 	border-width: 2px;
